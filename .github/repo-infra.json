@@ -16,5 +16,6 @@
   ],
   "release_assets": [
     "oposs_isam_alarm-*.mkp"
-  ]
+  ],
+  "checkmk_exchange_icon": "Networking"
 }
