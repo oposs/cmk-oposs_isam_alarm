@@ -1,7 +1,7 @@
 # cmk-oposs_isam_alarm
 
 Checkmk special agent plugin for ISAM alarm status monitoring.
-Migrated from oegig-plugins to Checkmk 2.3.x v2 API.
+Migrated from a legacy plugin to Checkmk 2.3.x v2 API.
 
 ## Components
 
